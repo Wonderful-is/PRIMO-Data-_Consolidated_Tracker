@@ -297,19 +297,23 @@ app.layout = dbc.Container(
                                 html.Br(),
                                 dbc.ButtonGroup(
                                     [
-                                        dbc.Button(
-                                            "🔍 Open Participant Review Dashboard",
-                                            href="#",
-                                            target="_blank",
-                                            color="light",
-                                            className="me-2",
-                                        ),
-                                        dbc.Button(
-                                            "🏠 Clinical Dashboard Home",
-                                            href="#",
-                                            target="_blank",
-                                            color="secondary",
-                                        ),
+                                        
+                                        dbc.Button("📋 Open Form & Follow-up Tracker", id="open-tracker-btn", href=f"http://127.0.0.1:8053/?version={DEFAULT_VERSION}", target="_blank", color="success", className="me-2"),
+                                        #dbc.Button("🔍 Open Participant Review Dashboard", href="#", target="_blank", color="light", className="me-2"),
+                                        dbc.Button("🏠 Clinical Dashboard Home", href="#", target="light", color="secondary"),
+                                        # dbc.Button(
+                                        #     "🔍 Open Participant Review Dashboard",
+                                        #     href="#",
+                                        #     target="_blank",
+                                        #     color="light",
+                                        #     className="me-2",
+                                        # ),
+                                        # dbc.Button(
+                                        #     "🏠 Clinical Dashboard Home",
+                                        #     href="#",
+                                        #     target="_blank",
+                                        #     color="secondary",
+                                        # ),
 
                                         # dbc.Button(
                                         #     "🔍 Open Participant Review Dashboard",
