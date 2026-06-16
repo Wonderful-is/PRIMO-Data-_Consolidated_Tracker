@@ -1,0 +1,21 @@
+Query_ID,Category,record_id,participant_id,family_id,site,Issue,Recommended_Action,Status
+PID001,Mother-Baby linkage mismatch,210,CUB002B,CUB001,CUB,Baby ID suggests family_id should be CUB002,Verify neonatal registration form and mother's participant ID,Open
+PID002,Mother-Baby linkage mismatch,211,CUB001B,CUB003,CUB,Baby ID suggests family_id should be CUB001,Verify neonatal registration form and mother's participant ID,Open
+PID003,Duplicate Mother ID,116,CUB013,CUB013,CUB,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID004,Duplicate Mother ID,234,CUB013,CUB013,CUB,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID005,Duplicate Mother ID,253,LWI023,LWI023,LWI,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID006,Duplicate Mother ID,258,LWI023,LWI023,LWI,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID007,Duplicate Mother ID,206,WNG008,WNG008,WNG,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID008,Duplicate Mother ID,274,WNG008,WNG008,WNG,Same mother participant ID appears under multiple REDCap record_id values,Verify which REDCap record is correct,Open
+PID009,Duplicate Baby ID,241,LWI020B,LWI020,LWI,Same baby participant ID appears under multiple REDCap record_id values,Verify neonatal registration and retain/correct the correct record,Open
+PID010,Duplicate Baby ID,263,LWI020B,LWI020,LWI,Same baby participant ID appears under multiple REDCap record_id values,Verify neonatal registration and retain/correct the correct record,Open
+PID011,Orphan Record,43,,,,Missing baby and/or mother linkage,Verify participant enrollment/linkage in REDCap,Open
+PID012,Orphan Record,142,,,,Follow-up record without baseline participant,Verify participant enrollment/linkage in REDCap,Open
+PID013,Orphan Record,143,,,,Follow-up record without baseline participant,Verify participant enrollment/linkage in REDCap,Open
+PID014,Orphan Record,144,,,,Follow-up record without baseline participant,Verify participant enrollment/linkage in REDCap,Open
+PID015,ID symbol/spacing issue,272,,,,part_id value 'KVM027 ' normalizes to 'KVM027',Verify ID formatting and correct spacing/symbols in REDCap if needed,Open
+PID016,ID symbol/spacing issue,102,,,,mum_part_id value 'MITI008B ' normalizes to 'MITI008B',Verify ID formatting and correct spacing/symbols in REDCap if needed,Open
+PID017,ID symbol/spacing issue,186,,,,mum_part_id value 'KVM012 ' normalizes to 'KVM012',Verify ID formatting and correct spacing/symbols in REDCap if needed,Open
+PID018,ID symbol/spacing issue,187,,,,mum_part_id value 'KVM004 ' normalizes to 'KVM004',Verify ID formatting and correct spacing/symbols in REDCap if needed,Open
+PID019,O vs 0 ID issue,33,,,,part_id value 'MITIO23' may contain letter O instead of number 0,Verify whether O should be corrected to 0 in the participant ID,Open
+PID020,O vs 0 ID issue,295,,,,part_id value 'LWIO30' may contain letter O instead of number 0,Verify whether O should be corrected to 0 in the participant ID,Open

@@ -1,0 +1,8 @@
+check,value
+missing_participant_id,0
+missing_family_id,0
+invalid_site_rows,0
+open_query_log_items,20
+duplicate_roster_rows,0
+baby_family_id_ends_with_B,0
+baby_linked_to_self,0

@@ -1,0 +1,10 @@
+variable_name,source_variables,description
+mother_id,part_id from baseline_arm_1,Maternal participant ID merged across all rows with the same record_id
+baby_id_from_registration,part_id_ch,Baby participant ID extracted from neonatal registration records
+mother_id_from_baby_registration,mum_part_id,Mother participant ID recorded on the neonatal registration form
+participant_id,"mother_id, part_id_ch",Unique participant identifier; mother uses mother_id and baby uses part_id_ch
+family_id,"mother_id, mum_part_id",Mother-baby family linkage ID; identifies the mother/family unit
+family_id_original,family_id,Original family_id before automatic correction when baby family_id ended with B
+site,family_id,Study site extracted from the alphabetic prefix of family_id
+participant_type,"redcap_event_name, redcap_repeat_instrument",Classifies row as Mother or Baby
+study_arm,participant_type,Classifies row as Femme or Bebe

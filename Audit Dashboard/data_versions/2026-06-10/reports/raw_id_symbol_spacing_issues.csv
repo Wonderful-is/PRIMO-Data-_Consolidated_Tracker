@@ -1,0 +1,5 @@
+record_id,redcap_event_name,redcap_repeat_instrument,id_column,original_id,normalized_id
+272,baseline_arm_1,,part_id,KVM027 ,KVM027
+102,neonatal_1_m0_arm_2,formulaire_de_registration_nonatal_neonatal_regist,mum_part_id,MITI008B ,MITI008B
+186,neonatal_1_m0_arm_2,formulaire_de_registration_nonatal_neonatal_regist,mum_part_id,KVM012 ,KVM012
+187,neonatal_1_m0_arm_2,formulaire_de_registration_nonatal_neonatal_regist,mum_part_id,KVM004 ,KVM004

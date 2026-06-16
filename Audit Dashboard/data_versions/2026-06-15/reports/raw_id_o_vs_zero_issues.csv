@@ -1,0 +1,3 @@
+record_id,redcap_event_name,redcap_repeat_instrument,id_column,original_id,normalized_id,o_zero_version
+33,baseline_arm_1,,part_id,MITIO23,MITIO23,MITI023
+295,baseline_arm_1,,part_id,LWIO30,LWIO30,LWI030

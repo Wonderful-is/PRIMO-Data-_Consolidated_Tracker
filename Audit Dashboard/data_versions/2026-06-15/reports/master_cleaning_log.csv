@@ -1,0 +1,10 @@
+date,issue_type,affected_records,action_taken,reason
+2026-06-10,Invalid Site,record_id 87 (MYB000),Excluded,MYB is not a valid PRIMO study site
+2026-06-10,Invalid Site,record_id 203 (WDFL001),Excluded,WDFL is not a valid PRIMO study site
+2026-06-10,Family Linkage Correction,"record_id 102 (MITI008B), record_id 296 (LWI025B), record_id 297 (LWI022B), record_id 298 (LWI029B)",Corrected,Baby family_id incorrectly contained baby ID instead of mother ID; removed trailing 'B'
+2026-06-10,Orphan Records,"record_id 43, 142, 143, 144",Excluded,Records could not be linked to a valid participant_id or family_id
+2026-06-10,Duplicate Baby ID,record_id 241 and 263 (LWI020B),Added to Query Log,Duplicate baby participant ID requires site verification
+2026-06-10,Duplicate Mother ID,"record_id 116 and 234 (CUB013), record_id 253 and 258 (LWI023), record_id 206 and 274 (WNG008)",Added to Query Log,Same mother participant ID appears in multiple REDCap records; requires site verification
+2026-06-10,Mother-Baby Linkage Mismatch,"record_id 210 (CUB002B linked to CUB001), record_id 211 (CUB001B linked to CUB003)",Added to Query Log,Baby ID pattern suggests different family_id; requires site verification before correction
+2026-06-10,ID Symbol/Spacing and O-vs-0 Audit,See raw_id_symbol_spacing_issues.csv and raw_id_o_vs_zero_issues.csv,Documented / Added to Query Log if present,"Some IDs may differ only because of spaces, symbols, case, or letter O vs number 0"
+2026-06-10,Participant ID Pattern Review,record_id 283 with Participant IDs beginning with MITIP for(MITP024),Added to Query Log,

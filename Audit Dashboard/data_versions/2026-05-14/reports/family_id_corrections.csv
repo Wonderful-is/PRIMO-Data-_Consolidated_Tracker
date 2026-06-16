@@ -1,0 +1,5 @@
+record_id,participant_id,family_id_original,family_id,issue
+102,MITI008B,MITI008B,MITI008,Baby family_id entered as baby ID instead of mother ID
+296,LWI025B,LWI025B,LWI025,Baby family_id entered as baby ID instead of mother ID
+297,LWI022B,LWI022B,LWI022,Baby family_id entered as baby ID instead of mother ID
+298,LWI029B,LWI029B,LWI029,Baby family_id entered as baby ID instead of mother ID

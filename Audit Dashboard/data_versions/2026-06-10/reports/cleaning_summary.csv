@@ -1,0 +1,10 @@
+metric,value
+rows_raw,2073
+rows_clean,2064
+unique_participants,202
+unique_families,131
+unique_mothers,131
+unique_babies,71
+excluded_invalid_site_or_non_real_rows,3
+excluded_orphan_rows,6
+open_query_log_items,20

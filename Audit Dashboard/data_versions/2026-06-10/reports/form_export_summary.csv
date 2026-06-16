@@ -1,0 +1,10 @@
+file,form_name,rows,columns,unique_participants
+03_daily_form.csv,formulaire_quotidien_daily_form,688,180,130
+04_maternal_clinical_pathogen.csv,formulaire_rsum_des_tests_cliniques_des_pathognes,102,25,102
+05_neonatal_clinical_pathogen.csv,event-level neonatal pathogen variables,323,16,63
+06_outcome_form.csv,outcome_form,115,29,115
+07_prenatal_form.csv,formulaire_de_grossesse_et_de_suivi_pregnancy_and,120,72,110
+08_postpartum_pregnancy_outcome_form.csv,formulaire_de_rsultat_de_grossesse_pregnancy_outco,87,48,87
+09_neonatal_registration_form.csv,formulaire_de_registration_nonatal_neonatal_regist,72,26,71
+10_neonatal_followup_form.csv,formulaire_de_suivi_nonatal_neonatal_follow_up_for,368,72,69
+11_presentation_form.csv,formulaire_de_prsentation_presentation_form,134,96,131
