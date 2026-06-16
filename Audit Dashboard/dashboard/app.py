@@ -54,6 +54,12 @@ if not available_versions:
 DEFAULT_VERSION = available_versions[-1]
 
 
+# Local development
+# TRACKER_BASE_URL = "http://127.0.0.1:8053"
+
+# Production (Render)
+TRACKER_BASE_URL = "https://primo-data-consolidated-tracker-1.onrender.com"
+
 # =====================================================
 # EVENT ORDERS AND LABELS
 # =====================================================
@@ -298,9 +304,32 @@ app.layout = dbc.Container(
                                 dbc.ButtonGroup(
                                     [
                                         
-                                        dbc.Button("📋 Open Form & Follow-up Tracker", id="open-tracker-btn", href=f"http://127.0.0.1:8053/?version={DEFAULT_VERSION}", target="_blank", color="success", className="me-2"),
-                                        #dbc.Button("🔍 Open Participant Review Dashboard", href="#", target="_blank", color="light", className="me-2"),
-                                        dbc.Button("🏠 Clinical Dashboard Home", href="#", target="light", color="secondary"),
+
+                                        dbc.Button(
+                                            "📋 Open Form & Follow-up Tracker",
+                                            id="open-tracker-btn",
+                                            href=f"{TRACKER_BASE_URL}/?version={DEFAULT_VERSION}",
+                                            target="_blank",
+                                            color="success",
+                                            className="me-2",
+                                        ),
+
+                                        # dbc.Button(
+                                        #     "🔍 Open Participant Review Dashboard",
+                                        #     href="#",
+                                        #     target="_blank",
+                                        #     color="light",
+                                        #     className="me-2",
+                                        # ),
+
+                                        dbc.Button(
+                                            "🏠 Clinical Dashboard Home",
+                                            href="#",
+                                            color="secondary",
+                                        ),
+                                        # dbc.Button("📋 Open Form & Follow-up Tracker", id="open-tracker-btn", href=f"http://127.0.0.1:8053/?version={DEFAULT_VERSION}", target="_blank", color="success", className="me-2"),
+                                        # #dbc.Button("🔍 Open Participant Review Dashboard", href="#", target="_blank", color="light", className="me-2"),
+                                        # dbc.Button("🏠 Clinical Dashboard Home", href="#", target="light", color="secondary"),
                                         # dbc.Button(
                                         #     "🔍 Open Participant Review Dashboard",
                                         #     href="#",
